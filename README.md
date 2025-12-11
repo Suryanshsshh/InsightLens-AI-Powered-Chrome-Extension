@@ -1,28 +1,28 @@
 # ✅ **InsightLens – AI-Powered Chrome Extension**
 
-A smart, lightweight Chrome extension that enhances your browsing using AI — summaries, explanations, answers & more… instantly.
+A smart and lightweight Chrome extension that enhances your browsing experience using AI — instant summaries, explanations, and answers right when you need them.
 
 ---
 
 # 📌 **Features**
 
-✨ **AI Summaries** – Kisi bhi webpage ka instant summary.
-🔍 **Explain Anything** – Text highlight karo → Right-click → “Explain with AI”.
-💬 **Ask Anything** – Popup me query likho, AI se quick answers pao.
-📄 **Smart Context Detection** – Automatically page context identify karta hai.
-⚡ **Fast & Secure** – Lightweight design, no unnecessary tracking.
-🧩 **Beautiful UI** – Modern, clean popup with smooth UI/UX.
+✨ **AI Summaries** – Get instant summaries of any webpage.
+🔍 **Explain Anything** – Highlight text → Right-click → “Explain with AI”.
+💬 **Ask Anything** – Type your query in the popup and receive quick AI-powered responses.
+📄 **Smart Context Detection** – Automatically understands webpage context.
+⚡ **Fast & Secure** – Lightweight architecture, no unnecessary tracking.
+🧩 **Modern UI** – Clean and responsive popup interface.
 
 ---
 
 # 🛠️ **Tech Stack**
 
-| Component     | Used                                   |
-| ------------- | -------------------------------------- |
-| Frontend      | HTML, CSS, JavaScript                  |
-| Scripts       | Manifest v3, Background Service Worker |
-| AI API        | OpenAI API / Custom API (your key)     |
-| UI Components | Custom JS + Responsive Layout          |
+| Component  | Technology                    |
+| ---------- | ----------------------------- |
+| Frontend   | HTML, CSS, JavaScript         |
+| Engine     | Manifest v3 (Service Worker)  |
+| AI Backend | OpenAI API / Custom API Key   |
+| UI         | Custom JS + Responsive Layout |
 
 ---
 
@@ -45,15 +45,17 @@ InsightLens/
 
 ---
 
-# 🚀 **How to Install (Development Mode)**
+# 🚀 **Installation (Developer Mode)**
 
-### 1️⃣ Clone or Download the repo
+### 1️⃣ Clone the repository
 
 ```
 git clone https://github.com/Suryanshsshh/InsightLens-AI-Powered-Chrome-Extension.git
 ```
 
-### 2️⃣ Open Chrome → Extensions
+### 2️⃣ Open Chrome Extensions
+
+Open in your browser:
 
 ```
 chrome://extensions
@@ -61,9 +63,9 @@ chrome://extensions
 
 ### 3️⃣ Enable **Developer Mode**
 
-### 4️⃣ Click **Load Unpacked** → select project folder
+### 4️⃣ Click **Load Unpacked** and select the project folder
 
-✨ Extension install ho jayegi!
+Your extension is now installed!
 
 ---
 
@@ -71,34 +73,34 @@ chrome://extensions
 
 ### ▶️ Popup Mode
 
-Extension icon par click → AI se kuch bhi pooch lo.
+Click the extension icon → ask anything using AI.
 
-### ▶️ Right-Click Menu
+### ▶️ Context Menu
 
-Text highlight → **Explain with InsightLens**.
+Highlight text → **Explain with InsightLens**.
 
-### ▶️ Auto-Summary
+### ▶️ Auto Summary
 
-Article pages par auto-summary option aayega (if enabled).
+On article pages, an auto-summary button appears (if enabled).
 
 ---
 
 # 🔐 **API Key Setup**
 
-`background.js` me apni OpenAI API key daal do:
+Add your OpenAI API key inside `background.js`:
 
 ```js
 const OPENAI_KEY = "YOUR_API_KEY_HERE";
 ```
 
-⚠️ Never commit your real API key publicly.
+⚠️ **Never commit your real API key** to a public repository.
 
 ---
 
 # 🤝 **Contributing**
 
-Pull requests are welcome!
-Feel free to open issues for improvements or new features.
+Contributions are welcome!
+Feel free to submit issues or pull requests for improvements or new features.
 
 ---
 
@@ -108,8 +110,10 @@ MIT License © 2025
 
 ---
 
-# ⭐ **Like the project?**
+# ⭐ **Support the Project**
 
-Star ⭐ the repo — it motivates a lot!
+If you like this project, consider giving it a **⭐ star** on GitHub!
+
+
 
 
